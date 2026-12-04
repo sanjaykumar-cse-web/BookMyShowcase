@@ -1,0 +1,427 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #333;
+}
+
+
+/* NAVIGATION BAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: #171329;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #ff5277;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ff5277;
+}
+
+.nav-button {
+    text-decoration: none;
+    color: white;
+    background: #ff416c;
+    padding: 12px 22px;
+    border-radius: 25px;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 550px;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.65),
+    rgba(0,0,0,0.65)),
+    url("https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=1600")
+    center/cover;
+
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    font-size: 30px;
+    color: #ff5277;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 15px 30px;
+    background: #ff416c;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+
+/* SEARCH SECTION */
+
+.search-section {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+}
+
+.search-section h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.search-section input {
+    width: 45%;
+    padding: 16px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.search-section button {
+    padding: 16px 25px;
+    background: #ff416c;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
+/* CATEGORY SECTION */
+
+.categories {
+    padding: 70px 8%;
+    text-align: center;
+    background: #f4f0fa;
+}
+
+.categories h2,
+.events h2,
+.booking-section h2,
+.about h2,
+.contact h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: #777;
+    margin-bottom: 40px;
+    font-size: 17px;
+}
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.category-card {
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    font-size: 40px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-8px);
+    background: #ffeaf0;
+}
+
+.category-card h3 {
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+
+/* EVENTS SECTION */
+
+.events {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.event-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.event-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    text-align: left;
+}
+
+.event-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.event-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.event-info {
+    padding: 22px;
+}
+
+.event-info h3 {
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.event-info p {
+    color: #777;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.event-info h4 {
+    font-size: 15px;
+    margin-bottom: 12px;
+    color: #555;
+}
+
+.event-info .price {
+    color: #ff416c;
+    font-size: 25px;
+    margin-top: 15px;
+}
+
+.event-info button {
+    width: 100%;
+    padding: 13px;
+    background: #ff416c;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+/* BOOKING SECTION */
+
+.booking-section {
+    padding: 70px 20px;
+    background: #171329;
+    color: white;
+    text-align: center;
+}
+
+.booking-section form {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    color: #333;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: left;
+}
+
+.booking-section label {
+    display: block;
+    margin: 18px 0 10px;
+    font-weight: bold;
+}
+
+.booking-section input,
+.booking-section select {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.total-box {
+    background: #fce8ef;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.total-box h3 {
+    margin: 12px;
+}
+
+.total-box p {
+    font-size: 25px;
+    font-weight: bold;
+    color: #ff416c;
+    margin: 10px;
+}
+
+.submit-button {
+    width: 100%;
+    padding: 17px;
+    border: none;
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    color: white;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
+/* ABOUT SECTION */
+
+.about {
+    padding: 80px 12%;
+    text-align: center;
+    background: white;
+}
+
+.about p {
+    font-size: 18px;
+    line-height: 2;
+    color: #666;
+    margin-top: 25px;
+}
+
+
+/* CONTACT SECTION */
+
+.contact {
+    padding: 70px 20px;
+    text-align: center;
+    background: #f4f0fa;
+}
+
+.contact p {
+    font-size: 17px;
+    margin: 18px;
+    color: #555;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #171329;
+    color: white;
+    text-align: center;
+    padding: 35px;
+    line-height: 2;
+}
+
+footer h2 {
+    color: #ff5277;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .event-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .category-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .event-container {
+        grid-template-columns: 1fr;
+    }
+
+    .category-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero h2 {
+        font-size: 23px;
+    }
+
+    .search-section input {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    .nav-links {
+        gap: 12px;
+        font-size: 13px;
+    }
+
+}
